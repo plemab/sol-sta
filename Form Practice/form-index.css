@@ -1,0 +1,53 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #0e0e23;
+  color: #fff;
+  text-align: center;
+  padding: 30px;
+}
+
+h1 {
+  color: #14f195;
+}
+
+form {
+  max-width: 500px;
+  margin: auto;
+  background: #1a1a3d;
+  padding: 20px;
+  border-radius: 10px;
+}
+
+label {
+  display: block;
+  margin: 10px 0 5px;
+  text-align: left;
+}
+.logo-container {
+  margin: 20px 0;
+}
+input, select, textarea {
+  width: 100%;
+  padding: 10px;
+  border: none;
+  border-radius: 5px;
+  margin-bottom: 15px;
+}
+
+button {
+  background: #14f195;
+  color: #000;
+  font-weight: bold;
+  border: none;
+  padding: 12px 20px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #13c784;
+}
+.solana-logo {
+  width: 100px;
+  height: auto;
+}
